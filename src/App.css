@@ -1,0 +1,37 @@
+/* Full screen center */
+.main-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* gradient background */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card styling */
+.profile-card {
+  padding: 30px;
+  width: 300px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.profile-card:hover {
+  transform: scale(1.05);
+}
+
+/* Title */
+.title {
+  color: #4a4aff;
+  margin-bottom: 20px;
+}
+
+/* Info text */
+.info h4 {
+  margin: 10px 0;
+  color: #333;
+}
